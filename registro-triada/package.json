@@ -1,0 +1,6 @@
+{
+  "name": "registro-triada-sesamo",
+  "private": true,
+  "type": "module",
+  "dependencies": { "redis": "^4.7.0" }
+}

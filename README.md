@@ -18,3 +18,9 @@ View your app in AI Studio: https://ai.studio/apps/b84896fb-5d97-44a9-aaf2-59476
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+## registro-triada/
+
+Proyecto independiente (formulario de campo SESAMO Tríada) desplegado en Vercel en
+https://registro-triada.vercel.app y conectado a Google Sheets. Guía completa en
+[registro-triada/GUIA.md](registro-triada/GUIA.md).

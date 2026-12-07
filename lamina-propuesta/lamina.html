@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Lámina de propuesta · Estacionamiento de motocicletas en la PUCP</title>
+<style>
+@font-face{font-family:Newsreader;src:url(fonts/newsreader-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:Newsreader;src:url(fonts/newsreader-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:Newsreader;src:url(fonts/newsreader-latin-400-italic.woff2);font-weight:400;font-style:italic}
+@font-face{font-family:Newsreader;src:url(fonts/newsreader-latin-500-italic.woff2);font-weight:500;font-style:italic}
+@font-face{font-family:Manrope;src:url(fonts/manrope-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:Manrope;src:url(fonts/manrope-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:Manrope;src:url(fonts/manrope-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:Manrope;src:url(fonts/manrope-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:Manrope;src:url(fonts/manrope-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:"Open Sans";src:url(fonts/open-sans-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:"Open Sans";src:url(fonts/open-sans-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:"Open Sans";src:url(fonts/open-sans-latin-800-normal.woff2);font-weight:800}
+
+:root{
+  --teal:#538d82; --teal-d:#3d7368; --green:#d1f8b7; --cream:#fffff6; --ink:#1b1b1b; --mute:#55625e;
+  --carril:#f593ee; --rampa:#00f5dc; --dist:#ece08f; --lim:#ff8a86; --rec:#7a00ff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:840px;height:1188px;background:#fff}
+body{font-family:Manrope,sans-serif;color:var(--ink);position:relative;overflow:hidden}
+.m{position:absolute;left:42px;right:36px}
+
+/* Cabecera */
+h1{font-family:Newsreader,serif;font-weight:500;color:var(--teal);font-size:33px;line-height:.92;letter-spacing:-.2px}
+.sub{font-family:Newsreader,serif;font-style:italic;color:var(--teal);font-size:13.5px;margin-top:6px}
+.autores{position:absolute;right:36px;top:30px;text-align:right;font-size:11px;line-height:1.55;color:var(--mute)}
+
+/* Bloque superior */
+.foto{position:absolute;left:42px;top:118px;width:400px;height:288px;border-radius:6px;overflow:hidden;background:#d2d2d2}
+.foto img{width:100%;height:100%;object-fit:cover;object-position:40% 25%}
+.leyenda{position:absolute;right:8px;bottom:8px;background:rgba(255,255,255,.93);border-radius:5px;padding:6px 8px;font-size:8.6px;line-height:1.6;font-weight:600}
+.leyenda i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.lado{position:absolute;left:466px;right:36px;top:116px}
+.lado h3{font-family:Newsreader,serif;font-weight:400;font-size:19px;color:#2f3a37;margin-bottom:3px}
+.lado p{font-size:10.6px;line-height:1.42;color:#2f3a37;margin-bottom:13px}
+.lado b{font-weight:700}
+.nombre{position:absolute;left:42px;width:400px;top:412px}
+.nombre h2{font-family:"Open Sans",sans-serif;font-weight:800;font-size:17px;letter-spacing:-.1px}
+.nombre h2 span{color:var(--teal)}
+.nombre p{font-size:10px;line-height:1.42;color:var(--teal-d);margin-top:3px}
+
+/* Aspectos */
+.aspectos{position:absolute;left:24px;right:20px;top:494px;height:228px;background:var(--cream);padding:12px 18px 0 18px}
+.cols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+.col h4{font-family:"Open Sans",sans-serif;font-weight:800;font-size:15.5px;line-height:1.05}
+.col h4 small{display:block;font-family:Manrope;font-weight:600;font-size:9.6px;color:var(--teal);letter-spacing:.4px;text-transform:uppercase;margin-top:3px}
+.col .q{font-size:9.6px;font-style:italic;color:var(--mute);margin:5px 0 6px;border-left:2px solid var(--teal);padding-left:6px}
+.col ul{list-style:none}
+.col li{font-size:9.3px;line-height:1.36;margin-bottom:5px;padding-left:10px;position:relative}
+.col li:before{content:"";position:absolute;left:0;top:5px;width:4px;height:4px;border-radius:50%;background:var(--teal)}
+.col li b{font-weight:700}
+.col li.pend{color:var(--mute)}
+.col li.pend:before{background:none;border:1px solid var(--mute)}
+
+/* Modos de uso */
+.uso{position:absolute;left:42px;right:36px;top:730px;height:190px;background:var(--green);border-radius:6px;padding:12px 14px 0 14px}
+.uso h4,.imp h4{font-family:"Open Sans",sans-serif;font-weight:800;font-size:16px}
+.uso .lead{font-size:10px;color:#2b4a3a;margin:2px 0 8px}
+.pasos{display:grid;grid-template-columns:repeat(6,1fr);gap:0;position:relative}
+.paso{position:relative;padding:0 6px;text-align:center}
+.paso:not(:last-child):after{content:"";position:absolute;right:-4px;top:17px;width:8px;height:8px;border-top:2px solid var(--teal);border-right:2px solid var(--teal);transform:rotate(45deg)}
+.ico{width:38px;height:38px;border-radius:50%;background:#fff;margin:0 auto 6px;display:flex;align-items:center;justify-content:center;border:2px solid var(--teal)}
+.paso.alerta .ico{border-color:var(--rec)}
+.ico svg{width:22px;height:22px}
+.paso .n{font-size:8.5px;font-weight:800;color:var(--teal);letter-spacing:.5px}
+.paso .t{font-size:10px;font-weight:700;line-height:1.2;margin:1px 0 3px}
+.paso .d{font-size:8.9px;line-height:1.3;color:#2b3b33}
+.clave{position:absolute;right:14px;top:15px;font-size:10px;color:#1e3d33}
+.clave b{background:#fff;padding:1px 6px;border-radius:3px}
+
+/* Impacto */
+.imp{position:absolute;left:42px;right:36px;top:928px;height:172px;background:var(--teal);border-radius:6px;color:#fff;padding:12px 14px}
+.imp .og{position:absolute;left:300px;right:14px;top:12px}
+.imp .og small{font-family:Manrope;font-weight:800;font-size:9px;letter-spacing:.7px}
+.imp .og p{font-family:Newsreader,serif;font-size:14px;line-height:1.22;margin-top:2px}
+.imp .sol{font-size:9.7px;line-height:1.38;margin-top:5px;width:270px;color:#eaf5f1}
+.imp .sol b{color:#fff}
+.stats{position:absolute;left:14px;right:14px;bottom:12px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.stat{background:rgba(255,255,255,.12);border-radius:5px;padding:7px 9px;display:flex;gap:8px;align-items:center}
+.stat .num{font-family:Newsreader,serif;font-size:32px;line-height:1;font-weight:500;white-space:nowrap}
+.stat .num sup{font-size:15px}
+.stat .txt{font-size:8.9px;line-height:1.3}
+.stat .txt b{display:block;font-size:9.4px}
+.nota{position:absolute;left:42px;right:36px;top:1106px;font-size:7.8px;color:var(--mute);line-height:1.35}
+
+/* Pie */
+.pie{position:absolute;left:0;right:0;bottom:0;height:52px;background:#000;color:#fff;padding:9px 0 0 50px;font-size:8.4px;line-height:1.3;letter-spacing:.3px}
+.pie b{font-weight:800}
+.logo{position:absolute;right:46px;top:9px;display:flex;align-items:center;gap:6px;font-size:7.2px;line-height:1.1}
+.logo .c{width:33px;height:33px;border-radius:50%;background:#fff;color:#000;font-weight:800;font-size:7.4px;display:flex;align-items:center;justify-content:center}
+</style>
+</head>
+<body>
+
+<div class="m" style="top:30px">
+  <h1>Estacionamiento de motocicletas<br>en la PUCP</h1>
+  <div class="sub">Metodología e Investigación-Creación en Diseño 2</div>
+</div>
+<div class="autores">Abigail Padilla Mateo<br>Anthony Ccopa Infantes<br>Marco Diaz Bautista</div>
+
+<div class="foto">
+  <img src="boceto-propuesta.png" alt="Boceto en planta de la propuesta">
+  <div class="leyenda">
+    <div><i style="background:var(--carril)"></i>Nuevo carril</div>
+    <div><i style="background:var(--rampa)"></i>Rampa</div>
+    <div><i style="background:var(--dist)"></i>Nueva distribución</div>
+    <div><i style="background:var(--lim)"></i>Límite del carril</div>
+    <div><i style="background:var(--rec)"></i>Recorrido de entrada y salida</div>
+  </div>
+</div>
+
+<div class="lado">
+  <h3>Problemática</h3>
+  <p>Los espacios para motos son <b>cajones de autos readaptados</b> con conos y tiza. Al llenarse, quien estacionó del lado de la vereda <b>solo puede salir si se mueve la moto que está detrás</b>, algo que no controla. Llegar y encontrar sitio no garantiza poder retirarse.</p>
+  <h3>Contexto</h3>
+  <p>Playas del campus administradas por Apparka, con aforo «calculado al ojo» y horas punta entre 7:30 a. m. y 2:00 p. m. El personal orienta, pero <b>tiene prohibido mover motos</b>; los propios usuarios terminan moviendo vehículos ajenos.</p>
+  <h3>Usuario</h3>
+  <p>Motociclistas de la comunidad PUCP: quien busca estacionar cerca de su facultad (<b>el práctico</b>), quien cuida el espacio para maniobrar (<b>la cuidadosa</b>) y quien recién aprende cómo funciona el lugar (<b>el recién llegado</b>).</p>
+</div>
+
+<div class="nombre">
+  <h2>Ruta Libre · <span>cada moto con su propia salida</span></h2>
+  <p>Reorganización espacial de la zona de motos: un <b>carril de circulación delimitado</b> conecta el ingreso con cada posición; motos en <b>diagonal, frente al carril</b>, una <b>rampa</b> entre ambos niveles y señalización en el piso.</p>
+</div>
+
+<section class="aspectos">
+  <div class="cols">
+    <div class="col">
+      <h4>Aspectos E-E<small>Estético-expresivos</small></h4>
+      <div class="q">¿Qué comunica el espacio y cómo se lee?</div>
+      <ul>
+        <li><b>Código de color de tres estados:</b> plaza para moto, carril y paso que debe quedar libre. El color siempre acompaña una forma o palabra.</li>
+        <li><b>El piso es la guía:</b> demarcación permanente en lugar de tiza y conos, legible a distancia y bajo lluvia.</li>
+        <li><b>Palabras cotidianas</b> —MOTO, PASO, SALIDA— en los puntos de decisión: al entrar, al estacionar y al volver.</li>
+        <li>Un lenguaje visual propio que presenta la zona como <b>diseñada para motos</b>, no como espacio sobrante.</li>
+      </ul>
+    </div>
+    <div class="col">
+      <h4>Aspectos T-F<small>Técnico-funcionales</small></h4>
+      <div class="q">¿Cómo funciona y qué condiciones necesita?</div>
+      <ul>
+        <li><b>Carril perimetral de un solo sentido</b> con límites físicos, para que no se convierta en otra plaza.</li>
+        <li><b>Posiciones en diagonal</b> con frente al carril: cada moto entra y sale sin pasar por otra posición.</li>
+        <li><b>Rampa</b> acotada al tramo necesario, entre el carril y la zona de motos.</li>
+        <li><b>Mismo aforo máximo</b> que la distribución actual, con espacio lateral para subir, bajar y cargar la mochila.</li>
+        <li class="pend">Por comprobar: ancho del carril, pendiente de la rampa y giros con motos de distintos tamaños.</li>
+      </ul>
+    </div>
+    <div class="col">
+      <h4>Aspectos S-N<small>Socio-normativos</small></h4>
+      <div class="q">¿Cómo cambia la convivencia y qué reglas implica?</div>
+      <ul>
+        <li><b>Nadie toca la moto de otro:</b> desaparece la «negociación forzada» de mover vehículos ajenos y el riesgo de daños.</li>
+        <li><b>Reglas visibles</b> que no dependen de explicaciones del personal ni de conocer la costumbre del lugar.</li>
+        <li><b>Apparka</b> pasa de resolver bloqueos a orientar; acompaña el aprendizaje de usuarios nuevos.</li>
+        <li class="pend">Por revisar con la PUCP: permisos, paso peatonal de la vereda, accesibilidad, mantenimiento y réplica en otras playas.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="uso">
+  <h4>¿Cómo funciona? Modos de uso</h4>
+  <div class="lead">Recorrido de un motociclista en un día de aforo máximo.</div>
+  <div class="pasos">
+    <div class="paso">
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#538d82" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V6h7l2 3h7v11"/><path d="M8 13h8m-3-3 3 3-3 3"/></svg></div>
+      <div class="n">01</div><div class="t">Llegar y ubicar</div>
+      <div class="d">Sigue las señales del estacionamiento general hasta la zona de motos.</div>
+    </div>
+    <div class="paso">
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#538d82" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V4m-5 5 5-5 5 5"/></svg></div>
+      <div class="n">02</div><div class="t">Ingresar por el carril</div>
+      <div class="d">Avanza por el carril delimitado, sin atravesar plazas ocupadas.</div>
+    </div>
+    <div class="paso">
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#538d82" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l9 9"/><rect x="11" y="11" width="9" height="9" rx="1.5"/></svg></div>
+      <div class="n">03</div><div class="t">Estacionar en diagonal</div>
+      <div class="d">Ocupa una plaza marcada con el frente hacia el carril.</div>
+    </div>
+    <div class="paso alerta">
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#7a00ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg></div>
+      <div class="n">04</div><div class="t">Se llena mientras está en clases</div>
+      <div class="d">Llegan más motos; el carril sigue libre.</div>
+    </div>
+    <div class="paso">
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#538d82" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 19 9 9"/><path d="M9 15V9h6"/></svg></div>
+      <div class="n">05</div><div class="t">Retirar sin mover otras motos</div>
+      <div class="d">Sale de frente al carril y usa la rampa.</div>
+    </div>
+    <div class="paso">
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#538d82" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v16h-6"/><path d="M4 12h11m-4-4 4 4-4 4"/></svg></div>
+      <div class="n">06</div><div class="t">Salir por la ruta señalizada</div>
+      <div class="d">Se incorpora a la circulación general y deja el campus.</div>
+    </div>
+  </div>
+  <div class="clave"><b>Llegue primero o último, la salida es la misma.</b></div>
+</section>
+
+<section class="imp">
+  <h4>¿Qué soluciona? Impacto</h4>
+  <p class="sol">Hoy, al aforo máximo, la salida depende del <b>orden de llegada</b>. Con la propuesta, <b>cada posición tiene acceso directo a la circulación</b>: se mantiene la capacidad y se recupera la autonomía.</p>
+  <div class="og">
+    <small>OBJETIVO GENERAL</small>
+    <p>Que cada motociclista pueda estacionar y retirar su moto de forma autónoma, sin importar el orden de llegada ni la ocupación del estacionamiento.</p>
+  </div>
+  <div class="stats">
+    <div class="stat"><div class="num">100<sup>%</sup></div><div class="txt"><b>del aforo máximo conservado</b>Entran las mismas motos que hoy.</div></div>
+    <div class="stat"><div class="num">100<sup>%</sup></div><div class="txt"><b>de posiciones con salida directa</b>Hoy, las del lado de la vereda quedan encerradas.</div></div>
+    <div class="stat"><div class="num">0</div><div class="txt"><b>motos ajenas que mover para salir</b>Ni usuarios ni personal deben intervenir otro vehículo.</div></div>
+  </div>
+</section>
+
+<div class="nota">Porcentajes calculados sobre el plano de la propuesta al aforo máximo. Medidas, pendiente de la rampa y radios de giro por comprobar a escala real. Validación con storyboard en curso: sus resultados se incorporarán en la siguiente versión.</div>
+
+<footer class="pie">
+  FACULTAD DE<br><b>ARTE Y DISEÑO</b><br>ESPECIALIDAD DE DISEÑO INDUSTRIAL
+  <div class="logo"><div class="c">DIPUCP</div><div>DISEÑO<br>INDUSTRIAL<br><b>PUCP</b></div></div>
+</footer>
+</body>
+</html>

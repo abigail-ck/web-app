@@ -59,7 +59,7 @@ h1{font-family:Newsreader,serif;font-weight:500;color:var(--teal);font-size:33px
 .col li.pend:before{background:none;border:1px solid var(--mute)}
 
 /* Modos de uso */
-.uso{position:absolute;left:42px;right:36px;top:730px;height:190px;background:var(--green);border-radius:6px;padding:12px 14px 0 14px}
+.uso{position:absolute;left:42px;right:36px;top:730px;height:182px;background:var(--green);border-radius:6px;padding:12px 14px 0 14px}
 .uso h4,.imp h4{font-family:"Open Sans",sans-serif;font-weight:800;font-size:16px}
 .uso .lead{font-size:10px;color:#2b4a3a;margin:2px 0 8px}
 .pasos{display:grid;grid-template-columns:repeat(6,1fr);gap:0;position:relative}
@@ -75,11 +75,13 @@ h1{font-family:Newsreader,serif;font-weight:500;color:var(--teal);font-size:33px
 .clave b{background:#fff;padding:1px 6px;border-radius:3px}
 
 /* Impacto */
-.imp{position:absolute;left:42px;right:36px;top:928px;height:172px;background:var(--teal);border-radius:6px;color:#fff;padding:12px 14px}
-.imp .og{position:absolute;left:300px;right:14px;top:12px}
+.imp{position:absolute;left:42px;right:36px;top:918px;height:182px;background:var(--teal);border-radius:6px;color:#fff;padding:12px 14px}
+.imp .og{position:absolute;left:336px;right:14px;top:12px}
 .imp .og small{font-family:Manrope;font-weight:800;font-size:9px;letter-spacing:.7px}
 .imp .og p{font-family:Newsreader,serif;font-size:14px;line-height:1.22;margin-top:2px}
-.imp .sol{font-size:9.7px;line-height:1.38;margin-top:5px;width:270px;color:#eaf5f1}
+.imp .sol{display:flex;gap:9px;align-items:flex-start;margin-top:7px;width:300px;color:#eaf5f1}
+.imp .sol .big{font-family:Newsreader,serif;font-weight:500;font-size:29px;line-height:.95;color:#fff;white-space:nowrap}
+.imp .sol p{font-size:9.1px;line-height:1.33}
 .imp .sol b{color:#fff}
 .stats{position:absolute;left:14px;right:14px;bottom:12px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
 .stat{background:rgba(255,255,255,.12);border-radius:5px;padding:7px 9px;display:flex;gap:8px;align-items:center}
@@ -205,7 +207,7 @@ h1{font-family:Newsreader,serif;font-weight:500;color:var(--teal);font-size:33px
 
 <section class="imp">
   <h4>¿Qué soluciona? Impacto</h4>
-  <p class="sol">El <b>9,2 %</b> de los estudiantes de pregrado llega a la PUCP principalmente en <b>auto o moto</b>¹. Hoy, al aforo máximo, su salida depende del <b>orden de llegada</b>; con la propuesta, <b>cada posición tiene acceso directo a la circulación</b>.</p>
+  <div class="sol"><div class="big">≈ 2 350</div><p><b>estudiantes de pregrado llegan en auto o moto</b> (9,2 %)¹. Los motociclistas usan hoy un sistema pensado para autos, donde salir depende del orden de llegada. <b>Ruta Libre da a cada posición su propia salida.</b></p></div>
   <div class="og">
     <small>OBJETIVO GENERAL</small>
     <p>Que cada motociclista pueda estacionar y retirar su moto de forma autónoma, sin importar el orden de llegada ni la ocupación del estacionamiento.</p>
@@ -217,7 +219,7 @@ h1{font-family:Newsreader,serif;font-weight:500;color:var(--teal);font-size:33px
   </div>
 </section>
 
-<div class="nota">¹ Encuesta a 273 estudiantes de pregrado PUCP (Napa, Carbajal, Chacón y Cangalaya, 2024, tesis PUCP); equivale a cerca de 2 300 de los 25 519 estudiantes de pregrado del semestre 2026-2 (PUCP en Cifras). Porcentajes calculados sobre el plano de la propuesta al aforo máximo. Medidas, pendiente de la rampa y radios de giro por comprobar a escala real. Validación con storyboard en curso: sus resultados se incorporarán en la siguiente versión.</div>
+<div class="nota">¹ Encuesta a 273 estudiantes de pregrado PUCP (Napa, Carbajal, Chacón y Cangalaya, 2024, tesis PUCP); 9,2 % × 25 519 estudiantes de pregrado del semestre 2026-2 (PUCP en Cifras) ≈ 2 350; la encuesta agrupa auto y moto como un solo medio. Porcentajes calculados sobre el plano de la propuesta al aforo máximo. Medidas, pendiente de la rampa y radios de giro por comprobar a escala real. Validación con storyboard en curso: sus resultados se incorporarán en la siguiente versión.</div>
 
 <footer class="pie">
   FACULTAD DE<br><b>ARTE Y DISEÑO</b><br>ESPECIALIDAD DE DISEÑO INDUSTRIAL
